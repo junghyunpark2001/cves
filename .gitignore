@@ -1,5 +1,5 @@
-poc
-victim
-attacker
-lpe_full
+*/poc/poc
+*/poc/victim
+*/poc/attacker
+*/poc/lpe_full
 *.o
